@@ -281,10 +281,10 @@
       "text": {
         "jp": "{Name}がゲストとして\r\nパーティに加わった！",
         "official_en": "{Name} temporarily joined the party!",
-        "real_en": null
+        "real_en": "{Name} joined the party as a guest!"
       },
       "review": {
-        "status": "KEEP"
+        "status": "CHANGE"
       },
       "function": "game_text_unclassified",
       "context": {
@@ -651,10 +651,10 @@
       "text": {
         "jp": "このセーブデータで使用されている、追加コンテンツの権利が確認できません。\r\nセーブデータの使用を中止します。",
         "official_en": "Unable to verify the required rights for certain content in this save data. Loading canceled.",
-        "real_en": null
+        "real_en": "Unable to verify access to the additional content used by this save data. This save data cannot be used."
       },
       "review": {
-        "status": "KEEP"
+        "status": "CHANGE"
       },
       "function": "game_text_unclassified",
       "context": {
@@ -762,10 +762,10 @@
       "text": {
         "jp": "オプション設定のロードに失敗しました。\r\n設定をデフォルトに戻してゲームを続行します。",
         "official_en": "Failed to load option settings. Starting game with default settings.",
-        "real_en": null
+        "real_en": "Failed to load option settings. Restoring default settings and continuing the game."
       },
       "review": {
-        "status": "KEEP"
+        "status": "CHANGE"
       },
       "function": "game_text_unclassified",
       "context": {
@@ -1650,10 +1650,10 @@
       "text": {
         "jp": "言語切り替えを行うには\r\nゲームの再起動が必要になります。\r\n再起動してもよろしいですか？",
         "official_en": "The language will change upon resetting the game. Reset now?",
-        "real_en": null
+        "real_en": "Changing the language requires restarting the game. Restart now?"
       },
       "review": {
-        "status": "KEEP"
+        "status": "CHANGE"
       },
       "function": "game_text_unclassified",
       "context": {
